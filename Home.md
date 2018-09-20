@@ -21,3 +21,6 @@ Detangler:
 MuxViz:
 - Official page http://muxviz.net
 - Github page https://github.com/manlius/muxViz
+
+py3Plex:
+- https://github.com/SkBlaz/Py3Plex
